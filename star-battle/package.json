@@ -1,0 +1,15 @@
+{
+  "name": "orbital-breach",
+  "version": "2.0.0",
+  "private": true,
+  "description": "星环突围，一款可离线运行的 3D 太空空战游戏",
+  "scripts": {
+    "build": "python dev/build.py",
+    "test": "node dev/test.mjs verify",
+    "test:balance": "node dev/test.mjs balance",
+    "test:tour": "node dev/test.mjs tour"
+  },
+  "devDependencies": {
+    "puppeteer": "^25.16.0"
+  }
+}
